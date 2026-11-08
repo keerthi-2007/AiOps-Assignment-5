@@ -1,0 +1,11 @@
+[PASS] 1 valid request returns finite, positive ETA: status=200 prediction=[70.7]
+[PASS] 2 model version matches --expect-version: served 'v1', expected 'v1'
+[PASS] 3 batch result equals single-row results (order kept): batch=[32.0, 173.8, 83.6] singles=[32.0, 173.8, 83.6]
+[PASS] 4 model sanity: longer distance => longer ETA: ETA at 5/25/100 km = [32.0, 83.6, 277.0] (must increase)
+[PASS] 5 model sanity: heavier traffic never shortens ETA: ETA at traffic 0.05/0.5/0.95 = [55.7, 75.0, 94.2] (must not decrease)
+[PASS] 6 model sanity: more stops => longer ETA: ETA at 1/10/20 stops = [53.4, 92.3, 135.6] (more stops must take longer)
+[PASS] 7 invalid input is rejected with 422: rain=7 -> HTTP 422 (want 422)
+[PASS] 8 empty batch is rejected: empty batch -> HTTP 422
+[PASS] 9 single-row p95 latency within limit: p95 = 4.1 ms over 50 sequential requests (limit 80)
+
+SMOKE TEST PASSED (9/9 checks)

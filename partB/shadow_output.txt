@@ -1,0 +1,8 @@
+requests sent to each server        : 200
+versions answering                  : prod=['v1'] cand=['v2']
+(i)   mean |prod - cand|            : 9.48 min
+(ii)  share differing by > 10 min   : 35.0 % (70/200)
+(iii) p95 latency prod               : 4.3 ms (p50 2.8 ms)
+(iii) p95 latency cand               : 4.3 ms (p50 2.8 ms)
+      MAE vs true ETA on these 200 prod : 11.42 min
+      MAE vs true ETA on these 200 cand : 6.11 min

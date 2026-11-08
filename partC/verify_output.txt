@@ -1,0 +1,22 @@
+INFO 2026-11-08 13:53:33,068 serve 575478 -- Started Serve in namespace "serve".
+INFO 2026-11-08 13:53:33,091 serve 575478 -- Connecting to existing Serve app in namespace "serve". New http_options/controller_options will not be applied.
+INFO 2026-11-08 13:53:36,180 serve 575478 -- Application 'eta' is ready at http://127.0.0.1:8002/.
+INFO 2026-11-08 13:53:46,352 serve 575478 -- Connecting to existing Serve app in namespace "serve". New http_options/controller_options will not be applied.
+INFO 2026-11-08 13:53:54,571 serve 575478 -- Application 'eta' is ready at http://127.0.0.1:8002/.
+INFO 2026-11-08 13:53:56,754 serve 575478 -- Connecting to existing Serve app in namespace "serve". New http_options/controller_options will not be applied.
+INFO 2026-11-08 13:54:02,829 serve 575478 -- Application 'eta' is ready at http://127.0.0.1:8002/.
+INFO 2026-11-08 13:54:11,955 serve 575478 -- Connecting to existing Serve app in namespace "serve". New http_options/controller_options will not be applied.
+INFO 2026-11-08 13:54:18,031 serve 575478 -- Application 'eta' is ready at http://127.0.0.1:8002/.
+Ray cluster CPUs: 2.0
+deployments: {'EtaProd': 'HEALTHY', 'EtaCandidate': 'HEALTHY', 'Router': 'HEALTHY'}
+CPU left after deploy: 1.00 of 2.00 (prod 2x0.25 + candidate 1..3 x0.25 + router 0.25)
+[PASS] (a) candidate share within +-4 pp of 0.20: 203/1000 customers -> v2 = 0.203
+[PASS] (b) stickiness on second call (200 customers): 200/200 same arm
+[PASS] (c) stickiness after redeploying identical app: 200/200 same arm
+[PASS] (d) no candidate customer moves back to prod when weight 0.2 -> 0.5: 203 candidate customers, 0 moved back; new share = 0.513; 310 prod customers added
+[PASS] (e) X-Beta: 1 forces the candidate for 50 requests: without header arms={'v1'}, with header arms={'v2'}, versions={'v2'}
+hash()%1000 and sha256 bucket in two fresh processes: '308 0.02308' vs '85 0.02308'
+[PASS] (extra) sha256 bucket is stable across processes while hash() is not: see line above
+
+ALL 6 CHECKS PASSED
+[33m(raylet)[0m Task ServeController.graceful_shutdown failed. There are infinite retries remaining, so the task will be retried. Error: The actor is dead because it was killed by `ray.kill`.

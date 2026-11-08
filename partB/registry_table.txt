@@ -1,0 +1,3 @@
+ version     alias bundle
+       1      prod eta-v1
+       2 candidate eta-v2

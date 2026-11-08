@@ -1,0 +1,50 @@
+{
+  "criteria": {
+    "mae_gain": true,
+    "p95_latency": true,
+    "rush_slice": true,
+    "rain_slice": true
+  },
+  "promote": true,
+  "metrics": {
+    "prod": {
+      "mae": 11.9553,
+      "mae_rush": 19.679859894921194,
+      "mae_rain": 11.622736418511066,
+      "p95_ms": 1.1249836999922986
+    },
+    "candidate": {
+      "mae": 6.104850000000001,
+      "mae_rush": 8.579509632224168,
+      "mae_rain": 6.285311871227364,
+      "p95_ms": 1.0208113555563612
+    }
+  },
+  "thresholds": "defaults"
+}
+{
+  "criteria": {
+    "mae_gain": false,
+    "p95_latency": true,
+    "rush_slice": true,
+    "rain_slice": true
+  },
+  "promote": false,
+  "metrics": {
+    "prod": {
+      "mae": 11.9553,
+      "mae_rush": 19.679859894921194,
+      "mae_rain": 11.622736418511066,
+      "p95_ms": 1.0940315201878545
+    },
+    "candidate": {
+      "mae": 6.104850000000001,
+      "mae_rush": 8.579509632224168,
+      "mae_rain": 6.285311871227364,
+      "p95_ms": 1.3109485124005003
+    }
+  },
+  "thresholds": {
+    "min_rel_gain": 0.6
+  }
+}
