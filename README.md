@@ -29,7 +29,7 @@ See `REPORT.md` for the measurements, decisions and discussion of results.
 | `partC/verify_ray.py`, `verify_output.txt` | Canary verification script and saved output. |
 | `partD/smoke_eta.py` | Release smoke test; exits 0 on success and 1 on failure. |
 | `partD/smoke_output.txt`, `smoke_v2_output.txt` | Saved v1 and v2 smoke-test results when available. |
-| `REPORT.md` | Assignment report and interpretation of the measurements. |
+| `report-2.pdf` | Assignment report and interpretation of the measurements. |
 | `AI_DISCLOSURE.md` |  About usage of LLM's. |
 
 
